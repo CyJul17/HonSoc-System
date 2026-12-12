@@ -1,3 +1,4 @@
+![Project BG](./client/public/HonSoc%20BG.jpg)
 # Honor Society System 
 
 A system build for the CCIS Honor Society. It is a tutoring management system platform featuring schedule booking, digital logbook for calculator rental, and an annoucement/update board for students, mentors, mentees, and Honor Society Activities. 
